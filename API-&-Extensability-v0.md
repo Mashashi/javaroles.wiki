@@ -2,10 +2,12 @@ Know the API and how the framework extension points work and implement your cust
 
 # Project assets
 
-## pt.mashashi.javaroles.RoleBus.java
+In the package pt.mashashi.javaroles you can find
 
-## pt.mashashi.javaroles.RoleRegister.java
+## RoleBus.java
 
-## pt.mashashi.javaroles.ClassUtils.java
+## RoleRegister.java
 
-## pt.mashashi.javaroles.FileUtils.java
+## ClassUtils.java
+
+## FileUtils.java
