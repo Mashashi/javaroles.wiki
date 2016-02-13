@@ -1,11 +1,11 @@
 Know the API and how the framework extension points work and implement your custom version of java roles.
 
-# Class concerns
+# Project assets
 
-## RoleBus
+## pt.mashashi.javaroles.RoleBus.java
 
-## RoleRegister
+## pt.mashashi.javaroles.RoleRegister.java
 
-## ClassUtils
+## pt.mashashi.javaroles.ClassUtils.java
 
-## FileUtils
+## pt.mashashi.javaroles.FileUtils.java
