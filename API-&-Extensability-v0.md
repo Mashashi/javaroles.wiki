@@ -4,9 +4,9 @@ Know the API and how the framework extension points work and implement your cust
 
 In the package `pt.mashashi.javaroles` you can find
 
-## RoleBus.java
+## `RoleRegister.java`
 
-## RoleRegister.java
+## RoleBus.java
 
 ## ClassUtils.java
 
