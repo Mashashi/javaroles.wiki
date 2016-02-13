@@ -19,3 +19,5 @@ This definitions were not taken from literature. They might be inspired by some 
 ## Compose
 
 ## Rigid Injection
+
+## Registration
