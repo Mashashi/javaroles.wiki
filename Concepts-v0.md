@@ -8,6 +8,8 @@ This definitions were not taken from literature. They might be inspired by some 
 
 ## Role type
 
+## Role interface
+
 # Fields
 
 ## Object Role
@@ -21,3 +23,5 @@ This definitions were not taken from literature. They might be inspired by some 
 ## Rigid Injection
 
 ## Register
+
+## Role Calling Order
