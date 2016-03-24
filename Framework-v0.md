@@ -9,5 +9,3 @@ In the package `pt.mashashi.javaroles` you can find
 ## `RoleBus.java`
 
 ## `ClassUtils.java`
-
-## `FileUtils.java`
